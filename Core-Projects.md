@@ -1,6 +1,6 @@
 # Common Libraries
 # Authentication Server
-# Login Server
+# Selection Server
 # World Server
 # Interaction Server
 
